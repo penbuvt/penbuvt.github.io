@@ -25,6 +25,10 @@ This piece was preformed by Penbu and [Syzygy Altair][] on the piano and violin 
 
 The score was created with [MuseScore 3](https://musescore.org/) and rendered with MuseScore General.
 
+Comments from Z:
+
+> Hi Orbeez! Thank you so much for all of your support on this release 💖  This was the work of the INCREDIBLY talented Penbu and Mino, and I'm so honored that they let me hop on for the ride! 😉 I hope you enjoy this last cover before my indefinite hiatus (and maybe it'll give you something to listen to while I'm gone!) ❤️ Thank you all for the most stellar two years... here's to many more in the future! I'll Z you all soon!
+
 Comments from Mino:
 
 > Hi everyone! I’m really excited about this release. Penbu and Z worked hard to make it happen, and I truly hope you enjoy and appreciate it as much as I do! I want to take this opportunity to thank them both for the chance they gave me and—since this is Z’s last livestream before her indefinite break—I want to thank her for everything she’s done for us over the past two years, wishing her the best and hoping she’ll return someday :)
