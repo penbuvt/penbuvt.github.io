@@ -18,7 +18,7 @@ Original composition by Penbu for piano + violin duet, inspired by a private [pi
 [piano-improv]: https://www.youtube.com/watch?v=JHBPa-tNtJc
 [making-of playlist]: https://www.youtube.com/playlist?list=PLNMaWutZ8vfMTKn-F_SYzCtV8IJupMOsM
 
-This piece was preformed by Penbu and [Syzygy Altair][] on the piano and violin respectively. The art was drawn by [Mino][] with coloured pencils on paper.
+This piece was preformed by Penbu and [Syzygy Altair][] on the piano and violin respectively. The art was drawn by [Mino][] with coloured pencils on paper and is available for free as [4K wallpapers][wallpapers].
 
 [Syzygy Altair]: https://www.youtube.com/@SyzygyAltairCh
 [Mino]: https://www.instagram.com/rmino_36
@@ -49,6 +49,7 @@ Comments from Mino:
 * Full score audio: [FLAC][score-flac], [MP3][score-mp3], [OGG][score-ogg]
 * Source: [MuseScore (MSCZ)][score-mscz]
 * Score and Parts (ZIP): [PDF][parts-pdf], [MusicXML][parts-mxl], [MIDI][parts-mid], [FLAC][parts-flac], [MP3][parts-mp3], [OGG][parts-ogg]
+* 4K Wallpaper Pack (ZIP): [JPEG][wallpapers]
 
 [perf-flac]:  https://files.penbuvt.ca/music/all-youve-done/Penbu%20-%20All%20You%27ve%20Done%20%28feat%20Syzygy%20Altair%29.flac
 [perf-mp3]:   https://files.penbuvt.ca/music/all-youve-done/Penbu%20-%20All%20You%27ve%20Done%20%28feat%20Syzygy%20Altair%29.mp3
@@ -63,3 +64,4 @@ Comments from Mino:
 [parts-mxl]:   https://files.penbuvt.ca/music/all-youve-done/Penbu%20-%20All%20You%27ve%20Done%20%28mxl%29.zip
 [parts-ogg]:   https://files.penbuvt.ca/music/all-youve-done/Penbu%20-%20All%20You%27ve%20Done%20%28ogg%29.zip
 [parts-pdf]:   https://files.penbuvt.ca/music/all-youve-done/Penbu%20-%20All%20You%27ve%20Done%20%28pdf%29.zip
+[wallpapers]: https://ko-fi.com/s/7f76ec9b21
